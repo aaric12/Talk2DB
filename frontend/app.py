@@ -529,7 +529,7 @@ with tab1:
       </div>
       <div class="footer-r">
         <span class="footer-link">Docs</span>
-        <span class="footer-link">GitHub</span>
+        <a class="footer-link" href="https://github.com/aaric12/Talk2DB" style="text-decoration: none">GitHub · Maintained by Anurag Gautam</a>
         <span class="footer-link">API</span>
       </div>
     </div>

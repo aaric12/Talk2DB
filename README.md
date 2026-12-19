@@ -97,7 +97,7 @@ You will need Python 3.11 or above and MySQL installed locally. You will also ne
 **Clone the repository**
 
 ```bash
-git clone https://github.com/nikhilyadav156/Talk2DB.git
+git clone https://github.com/aaric12/Talk2DB.git
 cd Talk2DB
 ```
 
@@ -189,7 +189,9 @@ Which department has the highest average salary
 
 ## About
 
-Built by **Nikhil Yadav** as part of a portfolio project.
+[Anurag Gautam (@aaric12)](https://github.com/aaric12) maintains [this copy of Talk2DB](https://github.com/aaric12/Talk2DB). For questions or bug reports, [open an issue](https://github.com/aaric12/Talk2DB/issues).
+
+**Nikhil Yadav** built the [original Talk2DB](https://github.com/nikhilyadav156/Talk2DB) as a portfolio project. The project presentation also credits **Adarsh Tiwari**.
 
 This project demonstrates end-to-end skills in LLM integration, RAG architecture, REST API development, database engineering and frontend design.
 
